@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environments
+.venv/
+.env
+
+# Data and experiment outputs
+dataset/
+log/
+logs/
+results/
+runs/
+wandb/
+
+# Local scratch scripts kept out of the public release
+scripts/legacy/ig_*.sh
+scripts/ig_*.sh

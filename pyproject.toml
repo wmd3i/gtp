@@ -1,0 +1,24 @@
+[project]
+name = "gtp"
+version = "0.1.0"
+description = "Training code for GTP offline reinforcement learning experiments"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "cython<3",
+    "d4rl",
+    "dm-control==1.0.20",
+    "gym==0.23.1",
+    "mujoco==3.1.6",
+    "mujoco-py>=2.1.2.14",
+    "ogbench>=1.2.1",
+    "patchelf>=0.17.2.4",
+    "python-dateutil==2.9.0.post0",
+    "setuptools==78.1.1",
+    "six>=1.17.0",
+    "torch>=2.11.0",
+    "wandb>=0.25.1",
+]
+
+[tool.uv.sources]
+d4rl = { git = "https://github.com/Farama-Foundation/d4rl", branch = "master" }
