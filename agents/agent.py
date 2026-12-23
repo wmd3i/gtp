@@ -352,7 +352,7 @@ class Agent(nn.Module):
             # GTP Loss
             z = torch.randn_like(action)
 
-            num_heun_step = np.random.randint(1, N - 1)
+            num_heun_step = 1  # Sample t and u at adjacent grid points.
             t_idx = self.sample_t_idx(batch_size, self.device, N, num_heun_step)
             s_idx = self.sample_s_idx(t_idx, N, num_heun_step)
             u_idx = t_idx + num_heun_step
